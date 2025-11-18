@@ -5,7 +5,7 @@ dotenv.config();
 
 const connectDB = async () => {
   try {
-    const mongoURI = process.env.MONGODB_URI || 'mongodb+srv://AI_Project_Management:Root_123@cluster0.ug5fsov.mongodb.net/?appName=Cluster0';
+    const mongoURI = process.env.MONGODB_URI;
     const conn = await mongoose.connect(mongoURI, {
       useNewUrlParser: true,
       useUnifiedTopology: true,
